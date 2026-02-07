@@ -1,9 +1,14 @@
-# Environnement virtuel
+# Créez ou éditez .gitignore
+nano .gitignore
+
+# Collez ce contenu :
+# Environnement
 venv/
 env/
 .venv/
+ENV/
 
-# Fichiers Python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -30,21 +35,43 @@ wheels/
 .idea/
 *.swp
 *.swo
+*~
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
-# Environnement
+# Application
+instance/
+.webassets-cache
+
+# Configurations sensibles
 .env
 .env.local
 .env.*.local
+secrets.py
+config.py
 
 # Base de données
 *.db
 *.sqlite3
-instance/
+*.sqlite
 
 # Logs
 *.log
 logs/
 
-# OS
-.DS_Store
-Thumbs.db
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution / packaging
+.Python
+pip-delete-this-directory.txt
+
+
