@@ -1,0 +1,26 @@
+{% extends "base.html" %} {% block title %}s'enregistrer-My connection{% endblock %}
+
+{% block content%}
+<siv class = "cadre">
+    <div class = "titre"><h2>s'inscrire</h2></div>
+    <div class = "Formulaire">
+        <from action= ""method = "POST">
+            <label for = "nom">Nom d'utilisateur:</label>
+            <div class= " input ">
+                <input type = " text " id = "nom"name = "nom">
+            </div>
+            <label for = "email">Email:</label>
+            <div class= " input ">
+                <input type = " text " id = "email"name = "email">
+            </div>
+            <label for = "password">Mot de pass:</label>
+            <div class= " input ">
+                <input type = " text " id = "password"name = "password">
+            </div>
+            <input class = "slide-left" type = "submit"name = "submit" value = "s'enregistrer">
+            <a href = "/login"><p>Vous avez deja un compte?</p></a>
+        </from>
+    </div>
+</div>
+{% endblock%}
+

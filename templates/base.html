@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang "fr">
+    <head>
+        <meta charset"STF-8">
+        <title>{% Block title %}inscription sur My connection {%{% endblock %}%}</title>
+        <link rel = "stylesheet" href = "{{url_for('static',filename = "css/style.css")}}">
+    </head>
+    <body>
+        {% with messages = get_flasked_messages(with_categories = true) %}
+        {% if messages %}
+        {% for category.message in messages %}
+        {% if catecory == 'error' %}
+        <div class = "alert">
+            {{message}}
+        </div>
+        {% else %} 
+        <div class = "alert-correct">
+            {{message}}
+        </div>
+        {% endif %}
+        {% enfor %}
+        {% endif %}
+        {% enwith %}    
+
+        {% Block content %}
+
+        {%{% endblock %}%}
